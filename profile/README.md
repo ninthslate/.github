@@ -19,6 +19,3 @@ Ninth Slate is an independent technology and product brand being established in 
 Understand the problem. Build a focused solution. Verify the result. Improve from evidence.
 
 Independent products will be introduced when they are ready for public release.
-
-**Founder:** Nicola Rigoni — Full-Stack Developer.
-
